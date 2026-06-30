@@ -1,0 +1,9 @@
+tuner_output/
+music_output/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.egg-info/
+# std Lua libs are copied in from brilliant_msg at runtime
+lua/*.min.lua

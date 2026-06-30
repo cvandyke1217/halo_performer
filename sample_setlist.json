@@ -1,0 +1,35 @@
+{
+  "setlists": [
+    {
+      "id": "setlist-1",
+      "name": "Demo Set",
+      "songIds": ["song-1"]
+    }
+  ],
+  "songs": {
+    "song-1": {
+      "id": "song-1",
+      "title": "Amazing Grace",
+      "artist": "Traditional",
+      "lines": [
+        {
+          "lyrics": "Amazing grace, how sweet the sound",
+          "chords": [
+            {"chord": "G", "charIndex": 0},
+            {"chord": "G7", "charIndex": 10},
+            {"chord": "C", "charIndex": 18},
+            {"chord": "G", "charIndex": 27}
+          ]
+        },
+        {
+          "lyrics": "That saved a wretch like me",
+          "chords": [
+            {"chord": "G", "charIndex": 0},
+            {"chord": "Em", "charIndex": 10},
+            {"chord": "D", "charIndex": 18}
+          ]
+        }
+      ]
+    }
+  }
+}
